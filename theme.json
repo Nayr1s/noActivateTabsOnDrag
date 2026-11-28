@@ -1,18 +1,9 @@
 {
-  "id": "no-activate-on-drag",
-  "name": "No Activate on Tab Drag",
-  "description": "При перетаскивании вкладка не становится активной",
-  "author": "you",
+  "id": "unload-on-close",
+  "name": "Unload Tab on Close Button",
+  "description": "Replaces close action with tab unload on regular tabs",
   "version": "1.0.0",
-  "homepage": "https://github.com/Nayr1s/noActivateTabsOnDrag",
-  "fork": ["zen"],
-  "scripts": {
-    "main.uc.js": {
-      "name": "No Activate on Tab Drag",
-      "description": "Prevents tab activation on drag",
-      "include": ["chrome://browser/content/browser.xhtml"],
-      "loadOrder": 10
-    }
-  },
-  "tags": ["tabs", "productivity"]
+  "author": "Local",
+  "js": true,
+  "style": "userChrome.css"
 }
