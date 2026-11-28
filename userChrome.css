@@ -1,3 +1,15 @@
-.tabbrowser-tab:not([pinned]) .tab-close-button {
-  list-style-image: url("chrome://browser/skin/zen-icons/minus.svg") !important;
+/* Прячем крестик на обычных загруженных вкладках */
+.tabbrowser-tab:not([pinned]):not([zen-essential="true"]):not([pending]) .tab-close-button {
+  display: none !important;
+}
+
+/* Показываем родную кнопку выгрузки (-) при наведении на обычную загруженную вкладку */
+.tabbrowser-tab:not([pinned]):not([zen-essential="true"]):not([pending]):hover .tab-reset-button {
+  display: flex !important;
+  opacity: 1 !important;
+}
+
+/* На всякий случай скрываем кнопку выгрузки, если вкладка уже выгружена ([pending]) */
+.tabbrowser-tab:not([pinned]):not([zen-essential="true"])[pending] .tab-reset-button {
+  display: none !important;
 }
